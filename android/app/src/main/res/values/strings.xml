@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Isaferca</string>
+    <string name="title_activity_main">Isaferca</string>
+    <string name="package_name">com.miferreteria.inventario</string>
+    <string name="custom_url_scheme">com.miferreteria.inventario</string>
+</resources>

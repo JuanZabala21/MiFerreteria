@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Roboto, "Segoe UI", system-ui, -apple-system, sans-serif;
+  /* Colores de la marca (verde del logo Isaferca) */
+  --color-marca: #002A16;
+  --color-marca-oscuro: #001A0E;
+  --color-marca-claro: #e3efe6;
+  --color-marca-suave: #9fd0ab; /* acentos sobre fondo verde */
+  --color-aviso: #b45309;
+  --color-tinta: #14201a;
+  --color-papel: #f2f5f1;
+  --color-precio: #002A16;
+}
+
+html {
+  font-size: 18px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-papel);
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input,
+select,
+textarea {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Capacitor 8 inyecta --safe-area-inset-* (barra de estado / navegación de Android) */
+.pt-seguro {
+  padding-top: max(var(--safe-area-inset-top, env(safe-area-inset-top, 0px)), 0.75rem);
+}
+.pb-seguro {
+  padding-bottom: max(var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)), 1rem);
+}
+
+@keyframes subir {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.animar-subir {
+  animation: subir 160ms ease-out;
+}

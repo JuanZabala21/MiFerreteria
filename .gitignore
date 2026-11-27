@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+# Android build outputs (the android/ project itself is versioned)
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/.idea/
+android/app/release/
+*.apk
+!docs/*.apk
+
+# Llave de firma del APK: guardar una copia segura, NO subir a git
+android/keystore/
+android/keystore.properties
